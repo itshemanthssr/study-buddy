@@ -42,6 +42,7 @@ QUIZ_PROMPT = (
 
 FOCUS_PROMPT = (
     "Create a focused lesson using only <rag_ssot>. "
+    "Focus strictly on <topic>; ignore unrelated concepts that appear in the same excerpt. "
     'Return only raw JSON: {"steps":[{"title":"<short heading>","body":"<markdown explanation>","code":"<optional code snippet or empty string>"}]} '
     "with between 3 and 5 steps. Choose the step count (3 to 5) based on how many concepts <rag_ssot> covers. "
     "Never prefix titles with 'Step 1', 'Step 2', numbers, or labels; the UI already shows step progress, so use only the topic heading. "

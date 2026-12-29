@@ -21,11 +21,11 @@ def parse_steps(text):
         return None
 
 
-def build_lesson(rag_context):
+def build_lesson(rag_context, topic=""):
     for temperature in (0.3, 0.1):
         try:
             raw = fetch_response(
-                [{"role": "user", "content": f"<rag_ssot>\n{rag_context}\n</rag_ssot>"}],
+                [{"role": "user", "content": f"<topic>{topic}</topic>\n<rag_ssot>\n{rag_context}\n</rag_ssot>"}],
                 system_prompt=FOCUS_PROMPT,
                 temperature=temperature,
             )

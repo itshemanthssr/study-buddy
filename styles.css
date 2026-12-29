@@ -316,7 +316,7 @@
     }
 
     & pre {
-        background: var(--surface);
+        background: var(--surface) !important;
         border: 1px solid var(--line);
     }
 }
@@ -325,6 +325,20 @@
     color: var(--ink) !important;
     background: var(--surface) !important;
     border: 1px solid var(--line);
+}
+
+.stApp [data-testid="stCode"] pre,
+.stApp pre {
+    background: var(--surface) !important;
+    border: 1px solid var(--line);
+    color: var(--text) !important;
+}
+
+.stApp pre code,
+.stApp pre code span {
+    background: transparent !important;
+    border: none !important;
+    color: var(--text) !important;
 }
 
 [data-testid="stChatInput"] {

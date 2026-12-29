@@ -250,7 +250,7 @@ def render_focused(session, collection):
                 st.error(REFUSAL)
                 return
             with st.spinner("Preparing lesson..."):
-                steps = build_lesson(rag_context)
+                steps = build_lesson(rag_context, topic)
             if not steps:
                 st.error(FOCUS_ERROR)
                 return
