@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+chat_history.json
+chat_history.tmp
+chromaDB_vec/
+.DS_Store
+Thumbs.db
